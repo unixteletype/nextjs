@@ -1,6 +1,493 @@
 {
   "nodes": {
-    "root": {}
+    "baseUI": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1753886858,
+        "narHash": "sha256-3YG4mjgl35xPz1wkPFjpqTm1mbUsxkWyVZOOd2oAMzU=",
+        "owner": "mui",
+        "repo": "base-ui",
+        "rev": "2ccc866a55c1fe59013cbcc75a0cdb2104160892",
+        "type": "github"
+      },
+      "original": {
+        "owner": "mui",
+        "ref": "v1.0.0-beta.2",
+        "repo": "base-ui",
+        "type": "github"
+      }
+    },
+    "baseline": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1769610047,
+        "narHash": "sha256-WBd5VJAc62ABSK9BxYDKl/e1bPphLLaojBZ++pU6/wA=",
+        "owner": "web-platform-dx",
+        "repo": "baseline-browser-mapping",
+        "rev": "ec8136ae9e034b332fab991d63a340d2e13b8afc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "web-platform-dx",
+        "ref": "v2.9.19",
+        "repo": "baseline-browser-mapping",
+        "type": "github"
+      }
+    },
+    "caniuse": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1759211241,
+        "narHash": "sha256-zMvvWVPUCSTfH7fdn0bmWqGMfimzvEmAsJ+s0IN2F5w=",
+        "owner": "browserslist",
+        "repo": "caniuse-lite",
+        "rev": "ede44c14e19d13fc6558ce8ad7a6d85447f9f4fe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "browserslist",
+        "ref": "1.0.30001746",
+        "repo": "caniuse-lite",
+        "type": "github"
+      }
+    },
+    "coreJs": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1724153611,
+        "narHash": "sha256-Q7PgAq9aiqQH2o+bjBZ6/TDGsz7ryzx21lYdu4ZaClM=",
+        "owner": "zloirock",
+        "repo": "core-js",
+        "rev": "d1e7889678f9d09ee4bb1d6bbd3184462567c730",
+        "type": "github"
+      },
+      "original": {
+        "owner": "zloirock",
+        "ref": "v3.38.1",
+        "repo": "core-js",
+        "type": "github"
+      }
+    },
+    "csstype": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1763379749,
+        "narHash": "sha256-9Lv15Bu5JUG9YbnQwPBXQtz+VW7tYwhs2mb0xMeWffI=",
+        "owner": "frenic",
+        "repo": "csstype",
+        "rev": "ecfa6195b5712cf580b2ad253dd4f8a4da831906",
+        "type": "github"
+      },
+      "original": {
+        "owner": "frenic",
+        "ref": "v3.2.3",
+        "repo": "csstype",
+        "type": "github"
+      }
+    },
+    "dotenv": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1687020440,
+        "narHash": "sha256-1GWImb/bzLxO6J3Nyal1v8lcjikEl/KzockT1ia1p6Y=",
+        "owner": "motdotla",
+        "repo": "dotenv",
+        "rev": "b13ca7bbdae868e2565db1188a033761ff59cb47",
+        "type": "github"
+      },
+      "original": {
+        "owner": "motdotla",
+        "ref": "v16.3.1",
+        "repo": "dotenv",
+        "type": "github"
+      }
+    },
+    "dotenvExpand": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1671201758,
+        "narHash": "sha256-Nxjfjp/4MmzSaKDAoN78lTenQ53+4JdVSWJxYFyjJRg=",
+        "owner": "motdotla",
+        "repo": "dotenv-expand",
+        "rev": "4ac51eac991d6ed87d1d56f35f4b85c77bb4ed5f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "motdotla",
+        "ref": "v10.0.0",
+        "repo": "dotenv-expand",
+        "type": "github"
+      }
+    },
+    "floatingUI": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1753866602,
+        "narHash": "sha256-jBZUT8N9tUyGEJ2ZDyUinfkSLzqUQIqWrMjoEgVze0Q=",
+        "owner": "floating-ui",
+        "repo": "floating-ui",
+        "rev": "38f8b5acc419a286538ce8d7f78c28d58edf6900",
+        "type": "github"
+      },
+      "original": {
+        "owner": "floating-ui",
+        "repo": "floating-ui",
+        "rev": "38f8b5acc419a286538ce8d7f78c28d58edf6900",
+        "type": "github"
+      }
+    },
+    "framework": {
+      "inputs": {
+        "baseUI": "baseUI",
+        "baseline": "baseline",
+        "caniuse": "caniuse",
+        "coreJs": "coreJs",
+        "csstype": "csstype",
+        "dotenv": "dotenv",
+        "dotenvExpand": "dotenvExpand",
+        "floatingUI": "floatingUI",
+        "layoutEffect": "layoutEffect",
+        "nanoid": "nanoid",
+        "nextjs": "nextjs",
+        "node": "node",
+        "objectAssign": "objectAssign",
+        "picocolors": "picocolors",
+        "postcss": "postcss",
+        "react": "react",
+        "reselect": "reselect",
+        "sourceMap": "sourceMap",
+        "styledJsx": "styledJsx",
+        "swc": "swc",
+        "tabbable": "tabbable",
+        "tslib": "tslib",
+        "types": "types",
+        "typescript": "typescript",
+        "undici": "undici",
+        "whatwgFetch": "whatwgFetch"
+      },
+      "locked": {
+        "path": "./nextjs",
+        "type": "path"
+      },
+      "original": {
+        "path": "./nextjs",
+        "type": "path"
+      },
+      "parent": []
+    },
+    "layoutEffect": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1747432648,
+        "narHash": "sha256-5PtVtkqeflLD0ll6iwRchRfS0du+/Mk6jGe7v3vxto8=",
+        "owner": "Andarist",
+        "repo": "use-isomorphic-layout-effect",
+        "rev": "711b17523cce55ec5ecb64500c8234fe8f8a046b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Andarist",
+        "ref": "v1.2.1",
+        "repo": "use-isomorphic-layout-effect",
+        "type": "github"
+      }
+    },
+    "nanoid": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1783844576,
+        "narHash": "sha256-z48TkKXfBLokuKKNPfKMKsgHWiyD4xRrptFPkAZ+Rgs=",
+        "owner": "ai",
+        "repo": "nanoid",
+        "rev": "9760e112757cf7d46a79abd7a133bc4958757bb8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ai",
+        "ref": "3.3.16",
+        "repo": "nanoid",
+        "type": "github"
+      }
+    },
+    "nextjs": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797456608,
+        "narHash": "sha256-rZK0+4e3zJMu4Q5dSZnP+65cCGQBIHxfufuMwOCo/gw=",
+        "owner": "vercel",
+        "repo": "next.js",
+        "rev": "975316f40fa35190800c810527eeeeba42f09310",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vercel",
+        "ref": "v16.5.3",
+        "repo": "next.js",
+        "type": "github"
+      }
+    },
+    "node": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796657807,
+        "narHash": "sha256-+9ffwpGz4lki1XiiZ69ZXH0U7dt8UeyW+OOb4aIJUkM=",
+        "ref": "refs/tags/v24.24.0",
+        "rev": "5ce7963b998f5e944b6f18def1dbe23e7e2e164d",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/nodejs/node.git"
+      },
+      "original": {
+        "ref": "refs/tags/v24.24.0",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/nodejs/node.git"
+      }
+    },
+    "objectAssign": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1484580913,
+        "narHash": "sha256-/CwJEfwA/yeBEk0kczHM4PC4CuAAjOotyUkdR7pX4XI=",
+        "owner": "sindresorhus",
+        "repo": "object-assign",
+        "rev": "a89774b252c91612203876984bbd6addbe3b5a0e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "sindresorhus",
+        "ref": "v4.1.1",
+        "repo": "object-assign",
+        "type": "github"
+      }
+    },
+    "picocolors": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1729102915,
+        "narHash": "sha256-B2u7a3GLvi4dqobFevH5WZfplw1C09rUVNohEAfN4BE=",
+        "owner": "alexeyraspopov",
+        "repo": "picocolors",
+        "rev": "7249f8c5d4825550f70bc1ea98652639933d3bbd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "alexeyraspopov",
+        "ref": "v1.1.1",
+        "repo": "picocolors",
+        "type": "github"
+      }
+    },
+    "postcss": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1784912631,
+        "narHash": "sha256-qAUMT6y6aFkNaBm+Eya/xL3rE+avarRHErdX9SDJalI=",
+        "owner": "postcss",
+        "repo": "postcss",
+        "rev": "eb9e1fe793740bb3280bdf5bf98147f857f011bd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "postcss",
+        "ref": "8.5.23",
+        "repo": "postcss",
+        "type": "github"
+      }
+    },
+    "react": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1795477698,
+        "narHash": "sha256-M5V50MSDU+Qj6yWvsmQ1ICmIF51SI80EN5emm1xzyh8=",
+        "owner": "facebook",
+        "repo": "react",
+        "rev": "89d7b2b4afda0e557dca094fa571779259e853db",
+        "type": "github"
+      },
+      "original": {
+        "owner": "facebook",
+        "repo": "react",
+        "rev": "89d7b2b4afda0e557dca094fa571779259e853db",
+        "type": "github"
+      }
+    },
+    "reselect": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1717280220,
+        "narHash": "sha256-UOP/yEY/gnR3aAQ97+59ptkZbPagIJ5HRpA90g+1f+8=",
+        "owner": "reduxjs",
+        "repo": "reselect",
+        "rev": "2d17a06720c15aab52f682c42de909df5041d9a5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "reduxjs",
+        "ref": "v5.1.1",
+        "repo": "reselect",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "framework": "framework"
+      }
+    },
+    "sourceMap": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1725812445,
+        "narHash": "sha256-7kOY6DA8Pp1uf4TkfNRcady0htlbwSdpBTduj35ZjqM=",
+        "owner": "7rulnik",
+        "repo": "source-map-js",
+        "rev": "428d49f6b1e1614f082b7706fa879a3d9c64f728",
+        "type": "github"
+      },
+      "original": {
+        "owner": "7rulnik",
+        "ref": "v1.2.1",
+        "repo": "source-map-js",
+        "type": "github"
+      }
+    },
+    "styledJsx": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1716582967,
+        "narHash": "sha256-Oh66XUyVXTrPoQajbmU6VuzJ+JOZN+bFAf1YL7OkO4A=",
+        "owner": "vercel",
+        "repo": "styled-jsx",
+        "rev": "d5bd4edc826cfb17332b81d5635be95d513867de",
+        "type": "github"
+      },
+      "original": {
+        "owner": "vercel",
+        "ref": "v5.1.6",
+        "repo": "styled-jsx",
+        "type": "github"
+      }
+    },
+    "swc": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797768329,
+        "narHash": "sha256-TR2PrlKgC0J2QWqFcBVD0catQ0cL5SkocyDl29zCzVs=",
+        "owner": "swc-project",
+        "repo": "swc",
+        "rev": "385fd5f71a5b4c813f3447e6b3c3a979d07277f5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "swc-project",
+        "ref": "v1.16.32",
+        "repo": "swc",
+        "type": "github"
+      }
+    },
+    "tabbable": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1687810581,
+        "narHash": "sha256-L9HcHDrW4A9jq/8MBkZmcvIrRuXYpFIadSIAsPXV3NY=",
+        "owner": "focus-trap",
+        "repo": "tabbable",
+        "rev": "98ad98efbeac039752e75997a9ab4e9d65e0f86b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "focus-trap",
+        "ref": "v6.2.0",
+        "repo": "tabbable",
+        "type": "github"
+      }
+    },
+    "tslib": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1730414416,
+        "narHash": "sha256-nxt9Ni3Yjw2J/Qqs5bXd4Pn2dN1z7HcXyHDjJ5bFIEA=",
+        "owner": "microsoft",
+        "repo": "tslib",
+        "rev": "d72d6f70b36286bc3f94a3dda1e64dcb568b1370",
+        "type": "github"
+      },
+      "original": {
+        "owner": "microsoft",
+        "ref": "v2.8.1",
+        "repo": "tslib",
+        "type": "github"
+      }
+    },
+    "types": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1763584966,
+        "narHash": "sha256-MDm/WsfuSn8+3MVut/WGXSwsc95wTULKn3v3uKA6OJA=",
+        "owner": "DefinitelyTyped",
+        "repo": "DefinitelyTyped",
+        "rev": "f272b462a1c0d84268b73b2f0c4e2e26c2bcb054",
+        "type": "github"
+      },
+      "original": {
+        "owner": "DefinitelyTyped",
+        "repo": "DefinitelyTyped",
+        "rev": "f272b462a1c0d84268b73b2f0c4e2e26c2bcb054",
+        "type": "github"
+      }
+    },
+    "typescript": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1758841876,
+        "narHash": "sha256-OVsvlHtYZhoCtTxdZO6mhVPpIICWEt1Q92Jqrf95jyM=",
+        "ref": "refs/tags/v5.9.3",
+        "rev": "c63de15a992d37f0d6cec03ac7631872838602cb",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/microsoft/TypeScript.git"
+      },
+      "original": {
+        "ref": "refs/tags/v5.9.3",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/microsoft/TypeScript.git"
+      }
+    },
+    "undici": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1757420582,
+        "narHash": "sha256-J06pm9Ish54aU3gz7yKPiCX4ckw3Ee4wPbSgI53Bf6Q=",
+        "owner": "nodejs",
+        "repo": "undici",
+        "rev": "7392d6f9f565e550e9047458c275ae77aeaefbb9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nodejs",
+        "ref": "v7.16.0",
+        "repo": "undici",
+        "type": "github"
+      }
+    },
+    "whatwgFetch": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1536323612,
+        "narHash": "sha256-tPwmWSCQDMqpODwzcFr5Zv/+/FrhB2lfwQIM0LCZhhQ=",
+        "owner": "JakeChampion",
+        "repo": "fetch",
+        "rev": "cc84bc284bd2d8eeddaf1c6a68e02e5329482f97",
+        "type": "github"
+      },
+      "original": {
+        "owner": "JakeChampion",
+        "ref": "v3.0.0",
+        "repo": "fetch",
+        "type": "github"
+      }
+    }
   },
   "root": "root",
   "version": 7
