@@ -4,13 +4,13 @@ Create a Next.js TypeScript project on Apple Silicon macOS. Replace unixteletype
 
 ```sh
 mkdir my-app && cd my-app
-nix flake init -t github:unixteletype/nextjs-flake#nextjs
+nix flake init -t github:unixteletype/nextjs#nextjs
 git init
 git add .
 nix run
 ```
 
-Visit http://127.0.0.1:3000 and edit `app/page.tsx`. The default template is also available without `#nextjs`. To pin a release, use `github:unixteletype/nextjs-flake/v0.1.0#nextjs` once that tag exists.
+Visit http://127.0.0.1:3000 and edit `app/page.tsx`. The default template is also available without `#nextjs`. To pin a release, use `github:unixteletype/nextjs/v0.1.0#nextjs` once that tag exists.
 
 ## Requirements
 
